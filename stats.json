@@ -1,94 +1,94 @@
 {
-  "updated_at": "2026-11-29T07:41:49+00:00",
+  "updated_at": "2026-11-29T20:41:34+00:00",
   "repository_count": 17,
   "counting_note": "Sum of HF repository download events; not unique users or complete-dataset downloads.",
-  "all_time": 1680669,
-  "last_30_days": 225563,
+  "all_time": 1702501,
+  "last_30_days": 246030,
   "repositories": [
     {
       "repo": "vLAR/PhysInOne",
-      "all_time": 78013,
-      "last_30_days": 7596
+      "all_time": 78316,
+      "last_30_days": 7740
     },
     {
       "repo": "PhysInOneP01/PhysInOneP01",
-      "all_time": 120132,
-      "last_30_days": 12924
+      "all_time": 121517,
+      "last_30_days": 14175
     },
     {
       "repo": "PhysInOneP02/PhysInOneP02",
-      "all_time": 137175,
-      "last_30_days": 14333
+      "all_time": 138572,
+      "last_30_days": 15539
     },
     {
       "repo": "PhysInOneP03/PhysInOneP03",
-      "all_time": 138060,
-      "last_30_days": 16726
+      "all_time": 139450,
+      "last_30_days": 17998
     },
     {
       "repo": "PhysInOneP04/PhysInOneP04",
-      "all_time": 136183,
-      "last_30_days": 16804
+      "all_time": 137566,
+      "last_30_days": 18040
     },
     {
       "repo": "PhysInOneP05/PhysInOneP05",
-      "all_time": 130636,
-      "last_30_days": 16143
+      "all_time": 131994,
+      "last_30_days": 17398
     },
     {
       "repo": "PhysInOneP06/PhysInOneP06",
-      "all_time": 128667,
-      "last_30_days": 16065
+      "all_time": 130024,
+      "last_30_days": 17318
     },
     {
       "repo": "PhysInOneP07/PhysInOneP07",
-      "all_time": 108660,
-      "last_30_days": 14678
+      "all_time": 109999,
+      "last_30_days": 15984
     },
     {
       "repo": "PhysInOneP08/PhysInOneP08",
-      "all_time": 112153,
-      "last_30_days": 15345
+      "all_time": 113528,
+      "last_30_days": 16681
     },
     {
       "repo": "PhysInOneP09/PhysInOneP09",
-      "all_time": 109244,
-      "last_30_days": 15168
+      "all_time": 110579,
+      "last_30_days": 16458
     },
     {
       "repo": "PhysInOneP10/PhysInOneP10",
-      "all_time": 118010,
-      "last_30_days": 15228
+      "all_time": 119363,
+      "last_30_days": 16521
     },
     {
       "repo": "PhysInOneP11/PhysInOneP11",
-      "all_time": 95692,
-      "last_30_days": 11337
+      "all_time": 97112,
+      "last_30_days": 12725
     },
     {
       "repo": "PhysInOneP12/PhysInOneP12",
-      "all_time": 55565,
-      "last_30_days": 10967
+      "all_time": 56937,
+      "last_30_days": 12307
     },
     {
       "repo": "PhysInOneP13/PhysInOneP13",
-      "all_time": 59282,
-      "last_30_days": 11878
+      "all_time": 60662,
+      "last_30_days": 13235
     },
     {
       "repo": "PhysInOneP14/PhysInOneP14",
-      "all_time": 57545,
-      "last_30_days": 10799
+      "all_time": 58908,
+      "last_30_days": 12130
     },
     {
       "repo": "PhysInOneP15/PhysInOneP15",
-      "all_time": 65998,
-      "last_30_days": 13399
+      "all_time": 67423,
+      "last_30_days": 14798
     },
     {
       "repo": "PhysInOneP16/PhysInOneP16",
-      "all_time": 29654,
-      "last_30_days": 6173
+      "all_time": 30551,
+      "last_30_days": 6983
     }
   ]
 }
