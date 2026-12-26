@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T13:27:08+00:00",
+  "updated_at": "2026-12-26T22:04:02+00:00",
   "repository_count": 17,
   "counting_note": "Sum of HF repository download events; not unique users or complete-dataset downloads.",
-  "all_time": 1942259,
-  "last_30_days": 289715,
+  "all_time": 1942597,
+  "last_30_days": 289253,
   "repositories": [
     {
       "repo": "vLAR/PhysInOne",
@@ -47,8 +47,8 @@
     },
     {
       "repo": "PhysInOneP08/PhysInOneP08",
-      "all_time": 127895,
-      "last_30_days": 18277
+      "all_time": 128233,
+      "last_30_days": 17815
     },
     {
       "repo": "PhysInOneP09/PhysInOneP09",
